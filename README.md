@@ -1,5 +1,5 @@
-# Qualia-CutScenes
+# Qualia-CloudFiles
 
-- Releases に動画ファイルを置く (MP4)
+- Releases にファイルを置く
 - Unity内でURLを元にダウンロードする
-- ダウンロードしたローカルファイルを用いて、動画再生する
+- ダウンロードしたローカルファイルを用いて、それぞれに応じた処理を行う
